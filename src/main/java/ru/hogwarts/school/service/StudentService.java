@@ -46,7 +46,7 @@ public class StudentService {
         return studentRepository.findByAgeBetween(min, max);
     }
 
-    public Collection<Student> findByNameContainingIgnoreCaseOrColorContainingIgnoreCase(Long facultyId) {
+    public Collection<Student> findStudentsByFacultyId(Long facultyId) {
         return studentRepository.findByFaculty_Id(facultyId);
     }
 }
