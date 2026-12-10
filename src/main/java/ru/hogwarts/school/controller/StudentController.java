@@ -67,7 +67,7 @@ public class StudentController {
     @GetMapping("/faculty/{facultyId}")
     //GET http://localhost:8080/student/faculty/1
     public ResponseEntity<Collection<Student>> getStudentsOfFaculty(@PathVariable Long facultyId) {
-        Collection<Student> allStudentsOfFaculty = studentService.findByNameContainingIgnoreCaseOrColorContainingIgnoreCase(facultyId);
+        Collection<Student> allStudentsOfFaculty = studentService.findStudentsByFacultyId(facultyId);
         return ResponseEntity.ok(allStudentsOfFaculty);
     }
 

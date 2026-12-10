@@ -23,7 +23,7 @@ public class Student {
     public Student() {
     }
 
-    public Student(Long id, String name, String age) {
+    public Student(String name, String age) {
         this.id = id;
         this.name = name;
         this.age = age;
@@ -71,5 +71,13 @@ public class Student {
                 ", name='" + name + '\'' +
                 ", age='" + age + '\'' +
                 '}';
+    }
+
+    public Faculty getFaculty() {
+        return faculty;
+    }
+
+    public void setFaculty(Faculty faculty) {
+        this.faculty = faculty;
     }
 }
