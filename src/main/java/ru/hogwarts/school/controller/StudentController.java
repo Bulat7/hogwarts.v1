@@ -71,4 +71,26 @@ public class StudentController {
         return ResponseEntity.ok(allStudentsOfFaculty);
     }
 
+    @GetMapping("/count")
+    //GET http://localhost:8080/student/count
+    public ResponseEntity<Integer> getAllStudentsCount() {
+        Integer allStudentsCount = studentService.getAllStudentsCount();
+        return  ResponseEntity.ok(allStudentsCount);
+    }
+
+    @GetMapping("/avg-age")
+    //GET http://localhost:8080/student/avg-age
+    public ResponseEntity<Double> getAverageAgeOfStudents() {
+        Double averageAgeOfStudents = studentService.getAverageAgeOfStudents();
+        return ResponseEntity.ok(averageAgeOfStudents);
+    }
+
+    @GetMapping("/last-five")
+    //GET http://localhost:8080/student/last-five
+    public ResponseEntity<Collection<Student>> getLastFiveStudents() {
+        Collection<Student> lastFiveStudents = studentService.getLastFiveStudents();
+        return ResponseEntity.ok(lastFiveStudents);
+    }
+
+
 }

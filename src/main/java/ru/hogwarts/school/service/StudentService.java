@@ -49,4 +49,16 @@ public class StudentService {
     public Collection<Student> findStudentsByFacultyId(Long facultyId) {
         return studentRepository.findByFaculty_Id(facultyId);
     }
+
+    public Integer getAllStudentsCount() {
+        return studentRepository.getAllStudentsCount();
+    }
+
+    public Double getAverageAgeOfStudents() {
+        return studentRepository.getAverageAgeOfStudents();
+    }
+
+    public Collection<Student> getLastFiveStudents() {
+        return studentRepository.getLastFiveStudents();
+    }
 }
