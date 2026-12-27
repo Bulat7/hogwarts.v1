@@ -91,6 +91,11 @@ public class StudentController {
         Collection<Student> lastFiveStudents = studentService.getLastFiveStudents();
         return ResponseEntity.ok(lastFiveStudents);
     }
+    @GetMapping("/name/{name}")
+    public ResponseEntity<Collection<Student>> getStudentByName(@PathVariable("name") String name) {
+        Collection<Student> students = studentService.getStudentByName(name);
+        return ResponseEntity.ok(students);
+    }
 
 
 }

@@ -61,4 +61,8 @@ public class StudentService {
     public Collection<Student> getLastFiveStudents() {
         return studentRepository.getLastFiveStudents();
     }
+
+    public Collection<Student> getStudentByName(String name) {
+        return studentRepository.findByName(name);
+    }
 }

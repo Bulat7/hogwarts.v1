@@ -20,4 +20,6 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
 
     @Query(value = "SELECT * FROM student ORDER BY id DESC LIMIT 5", nativeQuery = true)
     Collection<Student> getLastFiveStudents();
+
+    Collection<Student> findByName(String name);
 }
